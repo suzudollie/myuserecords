@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2dadf">
+<title>MYUSE RECORDS</title>
+<style>
+:root{--pink:#f2dadf;--plum:#77687f;--slate:#706c83;--lilac:#a092ac;--ice:#e9eaf0;--paper:#fffdfd;--ink:#29262c;--rule:#928895}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#eee9ed;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+.page{width:min(980px,calc(100% - 24px));margin:22px auto;background:var(--paper);border:1px solid #aaa1aa;box-shadow:5px 6px 0 rgba(112,108,131,.12)}
+.ticker{height:30px;background:var(--ice);border-bottom:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;padding:0 13px;font-size:9px;letter-spacing:.12em}
+.mast{padding:25px 22px 18px;position:relative;text-align:center}
+.mast small{font-size:9px;letter-spacing:.25em;color:var(--slate)}
+.wordmark{margin:9px 0 2px;font-size:clamp(48px,10vw,94px);line-height:.9;letter-spacing:-.105em;font-weight:900}
+.wordmark i{font-family:Georgia,serif;font-weight:400;letter-spacing:-.09em}
+.mast .hangul{font-size:11px;letter-spacing:.35em;color:var(--plum)}
+.note{position:absolute;left:5%;top:43%;font:italic 16px Georgia,serif;color:var(--lilac);transform:rotate(-12deg)}
+.note.right{left:auto;right:5%;top:25%;font-size:23px;transform:rotate(12deg)}
+nav{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;padding:12px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+nav a{font-size:9px;letter-spacing:.12em;border:1px solid var(--rule);border-radius:20px;padding:6px 15px}
+nav a:hover{background:var(--plum);color:white}
+.hero{min-height:360px;padding:32px 7%;background:var(--pink);position:relative;overflow:hidden}
+.hero .tiny{font-size:9px;letter-spacing:.17em}
+.hero h1{font-size:clamp(50px,11vw,105px);line-height:.78;letter-spacing:-.11em;margin:56px 0 28px;font-weight:900}
+.hero h1 span{display:block;text-align:right;font:italic  .95em Georgia,serif;letter-spacing:-.09em;color:var(--plum);padding-right:7%}
+.hero-foot{display:flex;align-items:end;justify-content:space-between;border-top:1px solid rgba(41,38,44,.55);padding-top:10px}
+.hero-foot p{font:italic 16px Georgia,serif;margin:0}
+.star{font-size:32px;color:var(--plum)}
+.band{background:var(--plum);color:#fff;padding:9px 12px;text-align:center;font-size:9px;letter-spacing:.24em}
+section{padding:36px 7%}
+.heading{display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:19px}
+.heading h2{font-size:25px;letter-spacing:-.06em;margin:0}
+.heading span{font-size:9px;letter-spacing:.12em;color:var(--slate)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center}
+.about .big{font:italic clamp(25px,4vw,39px)/1.08 Georgia,serif;color:var(--plum);margin:0;max-width:380px}
+.about .small{font-size:11px;line-height:1.7;max-width:290px;margin:0 0 0 auto}
+.roster{background:#f4eff4}
+.roster-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.artist{height:170px;padding:12px;border:1px solid var(--rule);background:var(--ice);display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.artist:nth-child(2){background:#f5e1e7;transform:translateY(12px)}
+.artist:nth-child(3){background:#e8e2ed}
+.artist .num{font-size:9px;letter-spacing:.12em}
+.artist .scribble{font:italic 27px Georgia,serif;color:var(--plum)}
+.artist .type{font-size:9px;letter-spacing:.1em}
+.newsline{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.news{padding:16px;border:1px solid var(--rule);background:#fff}
+.news:nth-child(2){background:var(--ice)}
+.news span{font-size:9px;letter-spacing:.14em;color:var(--slate)}
+.news p{font:italic 19px Georgia,serif;margin:18px 0 0;color:var(--plum)}
+.audition{background:var(--pink);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.audition h2{font:italic 38px Georgia,serif;color:var(--plum);margin:0}
+.audition p{font-size:10px;letter-spacing:.1em;margin:8px 0 0}
+.pill{border:1px solid var(--plum);border-radius:20px;padding:8px 14px;font-size:9px;letter-spacing:.13em;white-space:nowrap}
+footer{padding:18px 7%;background:var(--ice);border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:15px;align-items:center}
+footer strong{font-size:13px;letter-spacing:.08em}
+footer span{font-size:9px;letter-spacing:.1em;color:var(--slate)}
+@media(max-width:600px){.page{margin:10px auto}.note{font-size:12px;left:3%}.note.right{right:3%}.hero{min-height:310px}.hero h1{margin:62px 0 30px}.about{grid-template-columns:1fr}.about .small{margin:0}.roster-grid{grid-template-columns:1fr 1fr}.artist{height:145px}.artist:nth-child(2){transform:none}.newsline{grid-template-columns:1fr}.audition{align-items:flex-start;flex-direction:column}.heading h2{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="ticker"><span>MYUSE RECORDS</span><span>뮤즈 레코드</span><span>NO. 001 / 2026</span></div>
+<header class="mast">
+ <span class="note">a little muse</span><span class="note right">✳</span>
+ <small>INDEPENDENT OG & KCA LABEL</small>
+ <div class="wordmark">MYUSE <i>records</i></div>
+ <div class="hangul">뮤즈 레코드</div>
+</header>
+<nav><a href="#about">ABOUT</a><a href="#artists">ARTISTS</a><a href="#updates">UPDATES</a><a href="#auditions">AUDITIONS</a></nav>
+<main>
+<section class="hero">
+ <div class="tiny">A PLACE FOR THE UNEXPECTED · EST. 2026</div>
+ <h1>MAKE<br><span>some noise.</span></h1>
+ <div class="hero-foot"><p>music, people & everything in between.</p><span class="star">✧</span></div>
+</section>
+<div class="band">✳ &nbsp; FIND YOUR SOUND &nbsp; ✳ &nbsp; MAKE IT YOURS &nbsp; ✳</div>
+<section id="about">
+ <div class="heading"><h2>01 / ABOUT</h2><span>A NOTE FROM MYUSE</span></div>
+ <div class="about"><p class="big">A space to create<br>something <i>different.</i></p><p class="small">An independent OG & KCA label.<br>Built around creativity and the people behind it.</p></div>
+</section>
+<section class="roster" id="artists">
+ <div class="heading"><h2>02 / ARTISTS</h2><span>THE ROSTER</span></div>
+ <div class="roster-grid">
+  <article class="artist"><span class="num">01 — FILE</span><span class="scribble">Artist name</span><span class="type">GROUP / SOLO</span></article>
+  <article class="artist"><span class="num">02 — FILE</span><span class="scribble">Artist name</span><span class="type">GROUP / SOLO</span></article>
+  <article class="artist"><span class="num">03 — FILE</span><span class="scribble">Artist name</span><span class="type">GROUP / SOLO</span></article>
+ </div>
+</section>
+<section id="updates">
+ <div class="heading"><h2>03 / PINBOARD</h2><span>LATEST NOTES</span></div>
+ <div class="newsline">
+  <article class="news"><span>NOTE 001</span><p>new things soon...</p></article>
+  <article class="news"><span>NOTE 002</span><p>stay around ♡</p></article>
+ </div>
+</section>
+<section class="audition" id="auditions">
+ <div><h2>Auditions</h2><p>NOT OPEN RIGHT NOW.</p></div><span class="pill">CLOSED 𓂂</span>
+</section>
+</main>
+<footer><strong>MYUSE RECORDS 𝄞</strong><span>© 2026 · END OF PAGE</span></footer>
+</div>
+</body>
+</html>
